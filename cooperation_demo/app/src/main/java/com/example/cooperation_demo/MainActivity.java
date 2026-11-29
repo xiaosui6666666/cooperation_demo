@@ -1,6 +1,7 @@
 package com.example.cooperation_demo;
 
 import android.os.Bundle;
+import android.widget.Button;
 import android.widget.TextView;
 
 import androidx.activity.EdgeToEdge;
@@ -10,6 +11,9 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 public class MainActivity extends AppCompatActivity {
+    private Button btnClear;
+
+    private int count = 0;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -22,9 +26,13 @@ public class MainActivity extends AppCompatActivity {
             return insets;
         });
 
-        int count = 0;
+
         TextView tv  = findViewById(R.id.tv);
 
-        
+        btnClear = findViewById(R.id.btn_clear);
+        btnClear.setOnClickListener(v -> {
+            count = 0;
+            tv.setText("0");
+        });
     }
 }
