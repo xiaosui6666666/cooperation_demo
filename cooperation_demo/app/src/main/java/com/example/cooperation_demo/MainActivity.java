@@ -11,7 +11,9 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 public class MainActivity extends AppCompatActivity {
-    int count = 0;
+    private Button btnClear;
+
+    private int count = 0;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -24,7 +26,14 @@ public class MainActivity extends AppCompatActivity {
             return insets;
         });
 
+
         TextView tv  = findViewById(R.id.tv);
+
+        btnClear = findViewById(R.id.btn_clear);
+        btnClear.setOnClickListener(v -> {
+            count = 0;
+            tv.setText("0");
+
 
         Button btn = findViewById(R.id.btn);
         btn.setOnClickListener(v -> {
