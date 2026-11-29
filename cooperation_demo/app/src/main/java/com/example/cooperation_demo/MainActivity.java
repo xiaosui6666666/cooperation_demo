@@ -28,7 +28,7 @@ public class MainActivity extends AppCompatActivity {
 
         Button btn = findViewById(R.id.btn);
         btn.setOnClickListener(v -> {
-            count += 2;
+            count ++;
             tv.setText("count = " + String.valueOf(count));
         });
     }
