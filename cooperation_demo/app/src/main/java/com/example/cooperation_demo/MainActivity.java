@@ -33,6 +33,12 @@ public class MainActivity extends AppCompatActivity {
         btnClear.setOnClickListener(v -> {
             count = 0;
             tv.setText("0");
+
+
+        Button btn = findViewById(R.id.btn);
+        btn.setOnClickListener(v -> {
+            count += 2;
+            tv.setText("count = " + String.valueOf(count));
         });
     }
 }
